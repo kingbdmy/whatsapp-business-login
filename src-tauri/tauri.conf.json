@@ -1,0 +1,16 @@
+{
+  "productName": "WhatsApp Business Setup",
+  "version": "0.1.0",
+  "identifier": "com.kingbdmy.whatsapp-business-login",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "title": "WhatsApp Business Setup", "width": 820, "height": 700, "minWidth": 360, "minHeight": 560 }],
+    "security": { "csp": "default-src 'self'; img-src 'self' asset: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": { "active": true, "targets": "all" }
+}
